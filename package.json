@@ -1,11 +1,20 @@
 {
   "name": "backend2",
   "version": "1.0.0",
-  "description": "",
+  "description": " a backend at chai aur code channel - youtube",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "nodemon src/index.js"
   },
   "author": "ahmad",
-  "license": "ISC"
+  "license": "ISC",
+  "keywords": [
+    "javascript",
+    "backend",
+    "chai"
+  ],
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
 }
